@@ -29,9 +29,10 @@ if (Gate1 == Get1Answer) {
 
 
     let Gate3 = prompt("Will the value '0' open the wall? Type true or false");
-    let Gate3Answer = Boolean("0"); // false
+    let Gate3Answer = Boolean(0); // false
+    console.log (Gate3Answer)
 
-    if (Gate3 == String(Gate3Answer)) {
+    if (Gate3 == Gate3Answer) {
       alert("YAYY!! You passed Gate 3 — you've mastered type conversion!");
     } else {
       console.log(" OPPPPSS!! You lost at Gate 3");
